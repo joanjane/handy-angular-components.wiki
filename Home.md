@@ -2,11 +2,14 @@
 
 ## Index
 
-* [Setup](https://github.com/joanjane/handy-angular-components/tree/master/docs/setup.md)
+* [Setup](https://github.com/joanjane/handy-angular-components/wiki/Setup)
 * Components 
-    - [Dropdown](https://github.com/joanjane/handy-angular-components/tree/master/docs/dropdown.md)
-    - [Datepicker](https://github.com/joanjane/handy-angular-components/tree/master/docs/datepicker.md)
-* [Directives](https://github.com/joanjane/handy-angular-components/tree/master/docs/directives.md)
+    - [Dropdown](https://github.com/joanjane/handy-angular-components/wiki/Components.-Dropdown)
+    - [Datepicker](https://github.com/joanjane/handy-angular-components/wiki/Components.-Datepicker)
+* [Directives](https://github.com/joanjane/handy-angular-components/wiki/Components.-Directives)
+
+# Live sample
+See [live sample](https://joanjane.github.io/handy-angular-components/datepicker)!
 
 ## Examples
 To look a working sample using different options, see [this example](https://github.com/joanjane/handy-angular-components/tree/master/example).
