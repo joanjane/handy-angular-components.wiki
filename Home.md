@@ -8,7 +8,7 @@
     - [Datepicker](https://github.com/joanjane/handy-angular-components/wiki/Components.-Datepicker)
 * [Directives](https://github.com/joanjane/handy-angular-components/wiki/Components.-Directives)
 
-# Live sample
+## Live sample
 See [live sample](https://joanjane.github.io/handy-angular-components/datepicker)!
 
 ## Examples
